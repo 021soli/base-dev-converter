@@ -1,0 +1,11 @@
+{
+  "name": "base-dev-converter",
+  "version": "1.0.0",
+  "description": "Offline developer converter for Web3: ETH units, EIP-55 checksum addresses, hex/decimal, text/hex and function selectors. One web page, no wallet, no RPC.",
+  "main": "converter.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["ethereum", "base", "wei", "gwei", "checksum", "selector"],
+  "license": "MIT",
+  "devDependencies": { "ethers": "^6.13.4" },
+  "engines": { "node": ">=18" }
+}
